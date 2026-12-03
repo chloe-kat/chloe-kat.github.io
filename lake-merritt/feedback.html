@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Help Improve This Site | Lake Merritt</title>
+
+	<link rel="stylesheet" media="screen" href="style.css">
+	<link rel="stylesheet" media="print" href="print.css">
+
+	<meta name="description" content="Share questions, corrections, suggestions, and feedback about the Lake Merritt website">
+
+	<script src="includes.js"></script>
+	<script>
+		window.onload = includeHTML;
+	</script>
+</head>
+
+<body id="top">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+	<h1>Help Improve This Site</h1>
+	<p>Share your perspective on the Lake Merritt website</p>
+</header>
+
+<div w3-include-html="nav.html"></div>
+
+<div class="page-layout single-page-layout">
+	<nav class="breadcrumb" aria-label="Breadcrumb">
+		<a href="index.html">Home</a> &gt; Help Improve This Site
+	</nav>
+
+	<main id="main-content" class="content-column">
+		<section class="feedback-section" aria-labelledby="feedback-heading">
+			<h2 id="feedback-heading">Share Your Perspective</h2>
+
+			<p>Thank you for visiting <em>Lake Merritt: Nature, History, and Community</em>. This website is intended to be an informative and engaging exploration of Lake Merritt's wildlife, gardens, landmarks, and history. As the site continues to grow, you may notice missing or unclear information, factual errors, or other opportunities for improvement, and your feedback can help make it better. Questions, suggestions, corrections, and other comments are welcome. Providing your name and email address is completely optional. Include an email address only if you would like a response. Please do not submit sensitive or confidential information through this form.</p>
+
+			<p class="form-context">This form is part of Chloe Kathryn Williams's INFO 240 student website and uses the course-provided form processor. It should not be used for private or time-sensitive communication. You may also email <a href="mailto:chloe.williams@sjsu.edu">chloe.williams@sjsu.edu</a>.</p>
+
+			<form class="feedback-form" action="../../resources/reflect.php" method="post">
+				<p class="required-note">Fields marked with an asterisk
+				(<strong class="required-marker">*</strong>)
+				are <strong>required</strong>.</p>
+
+				<fieldset>
+					<legend>About Your Feedback</legend>
+
+					<div class="form-field">
+						<label for="message-type">
+						What would you like to share? 
+						<span class="required-marker" aria-hidden="true">*</span>
+						<span class="visually-hidden">(required)</span>
+						</label>
+						<select id="message-type" name="Message-Type" required>
+							<option value="">Select one</option>
+							<option value="Suggestion">Suggestion</option>
+							<option value="Question">Question</option>
+							<option value="Feedback">General feedback</option>
+							<option value="Correction">Correction</option>
+							<option value="Something else">Something else</option>
+						</select>
+					</div>
+
+					<div class="form-field">
+						<label for="site-area">Which part of the site is your message about? (optional, but helpful)</label>
+						<select id="site-area" name="Site-Area">
+							<option value="">Select a section</option>
+							<option value="Whole site">The whole site</option>
+							<option value="Wildlife">Wildlife</option>
+							<option value="Gardens">Gardens</option>
+							<option value="Necklace of Lights">Necklace of Lights</option>
+							<option value="Landmarks">Landmarks</option>
+							<option value="Navigation-Accessibility">Navigation or Accessibility</option>
+							<option value="Another Area">Another Area</option>
+						</select>
+					</div>
+
+					<div class="form-field">
+						<label for="visit-date">Date of your Lake Merritt visit (optional)</label>
+						<input type="date" id="visit-date" name="Visit-Date" aria-describedby="visit-date-help">
+						<span class="form-help" id="visit-date-help">Include this only when the date is relevant to your comment.</span>
+					</div>
+				</fieldset>
+
+				<fieldset>
+					<legend>Your Message</legend>
+
+					<div class="form-field">
+						<label for="message">
+						Question, suggestion, correction, or feedback
+						<span class="required-marker" aria-hidden="true">*</span>
+						<span class="visually-hidden">(required)</span>
+						</label>
+						<textarea id="message" name="Message" rows="8" required></textarea>
+					</div>
+				</fieldset>
+
+				<fieldset>
+					<legend>Optional Contact Information</legend>
+					<p class="fieldset-intro">You may submit the form without providing your name or email address.</p>
+
+					<div class="form-field">
+						<label for="name">Name (optional)</label>
+						<input type="text" id="name" name="Name" autocomplete="name">
+					</div>
+
+					<div class="form-field">
+						<label for="email">Email address (optional)</label>
+						<input type="email" id="email" name="Email" autocomplete="email" aria-describedby="email-help">
+						<span class="form-help" id="email-help">Provide your email address only if you would like a response.</span>
+					</div>
+				</fieldset>
+
+				<div class="consent-field">
+					<input type="checkbox" id="consent" name="Consent" value="yes" required>
+					<label for="consent">
+					I understand that this is a student project and consent to submitting my response for use in improving this website. 						
+					<span class="required-marker" aria-hidden="true">*</span>
+					<span class="visually-hidden">(required)</span>
+					</label>
+				</div>
+
+				<button type="submit">Submit Feedback</button>
+			</form>
+		</section>
+
+		<p class="back-to-top"><a href="#top">Back to top</a></p>
+	</main>
+</div>
+
+<div w3-include-html="footer.html"></div>
+
+</body>
+</html>

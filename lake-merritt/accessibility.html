@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Accessibility | Lake Merritt</title>
+
+    <link rel="stylesheet" media="screen" href="style.css">
+    <link rel="stylesheet" media="print" href="print.css">
+
+    <meta name="description" content="Accessibility and usability choices for the Lake Merritt website">
+
+    <script src="includes.js"></script>
+    <script>
+        window.onload = includeHTML;
+    </script>
+</head>
+
+<body id="top">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+    <h1>Accessibility</h1>
+    <p>Design choices that support an understandable and predictable experience</p>
+</header>
+
+<div w3-include-html="nav.html"></div>
+
+<main id="main-content" class="topic-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> &gt; Accessibility
+    </nav>
+
+    <section class="page-intro" aria-labelledby="accessibility-overview">
+        <h2 id="accessibility-overview">Accessibility and Usability</h2>
+        <p class="draft-copy">I kept the pages similar in structure and visual style to create flow and predictability for visitors. Repeated headers, navigation patterns, breadcrumbs, content layouts, and footers help users understand where they are and how to move through the site. The design uses colors inspired by the lake and its natural environment while maintaining calm backgrounds and readable text.</p>
+        <p class="draft-copy">Accessibility is an ongoing process rather than a one-time feature. The choices below describe how the current design supports different ways of reading, navigating, viewing, and listening to the site's content, as well as areas that may continue to improve as the project develops.</p>
+    </section>
+
+    <section class="content-section detail-list" aria-label="Accessibility design choices">
+        <article class="detail-row rights-row">
+            <div>
+                <h2>Color and Contrast</h2>
+                <p class="draft-copy">The site's blue, green, and light neutral colors reflect Lake Merritt, the water, and the surrounding gardens. Dark text appears on light backgrounds, while white or very light text appears on the darker header, navigation, and footer backgrounds. Representative text and background combinations were checked for contrast, and links are underlined rather than identified by color alone.</p>
+            </div>
+        </article>
+
+        <article class="detail-row rights-row">
+            <div>
+                <h2>Typography and Readability</h2>
+                <p class="draft-copy">The body text uses a font stack beginning with Verdana and Geneva, with a general sans-serif fallback. Headings use Georgia with a serif fallback. These familiar font stacks allow the browser to select an available typeface while keeping the appearance consistent. A generous line height, short paragraphs, descriptive headings, lists, tables, and white space make the pages easier to scan. Paragraph text is not justified because uneven spacing can reduce readability.</p>
+            </div>
+        </article>
+
+        <article class="detail-row rights-row">
+            <div>
+                <h2>Navigation and Keyboard Use</h2>
+                <p class="draft-copy">The site uses a shared navigation menu and footer on every page. Detail pages also include breadcrumbs, and longer pages provide section links or a Back to top link. A Skip to main content link lets keyboard users bypass the repeated header and navigation. Navigation links, submenu controls, form controls, disclosure widgets, and other interactive elements can be reached with a keyboard. Visible focus outlines help keyboard users identify the currently selected control.</p>
+            </div>
+        </article>
+
+        <article class="detail-row rights-row">
+            <div>
+                <h2>Responsive Layout</h2>
+                <p class="draft-copy">The viewport setting, flexible images, CSS Grid and Flexbox layouts, and media queries allow the site to adapt to smaller screens. Multi-column content changes to a single-column layout when space is limited, and expandable submenu controls keep the mobile navigation shorter while providing access to every link. Images use flexible widths so that they do not extend beyond the available content area.</p>
+            </div>
+        </article>
+
+        <article class="detail-row rights-row">
+            <div>
+                <h2>Photographs, Video, and Audio</h2>
+                <p class="draft-copy">Content photographs include alternative text, and many photographs also include visible captions that provide additional context. The decorative header photograph is applied through CSS so that it does not add unnecessary screen-reader output. Embedded video and audio players have descriptive titles and direct fallback links.</p>
+                <p class="draft-copy">The brown pelican video contains natural ambient sound rather than speech or narration. The nearby heading and paragraph explain the pelican's diving behavior, so understanding the activity does not depend on hearing the recording. The two bird-call audio recordings are introduced by text that identifies the birds and describes the sounds visitors will hear.</p>
+            </div>
+        </article>
+
+        <article class="detail-row rights-row">
+            <div>
+                <h2>Forms, Motion, and Printing</h2>
+                <p class="draft-copy">The feedback form uses visible labels, grouped fields, optional-field instructions, required-field indicators, and a privacy reminder. Visitors who prefer reduced motion are not given smooth scrolling. A separate print stylesheet removes navigation and embedded players, simplifies the layout, and prints external web addresses so the content remains useful on paper.</p>
+            </div>
+        </article>
+    </section>
+
+    <p class="back-to-top"><a href="#top">Back to top</a></p>
+</main>
+
+<div w3-include-html="footer.html"></div>
+
+</body>
+</html>
